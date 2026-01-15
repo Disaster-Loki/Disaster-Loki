@@ -1,46 +1,68 @@
 <h1 align="center">
-  Hi guys, I'm <span style="color: dodgerblue; font-weight: bold;">SEBASTIÃO</span>, but known as <span style="background: linear-gradient(to right, darkred, red); -webkit-background-clip: text; color: transparent; font-weight: bold;">LOKI</span>
+  Hi 👋, I'm <b>Sebastião</b><br>
+  but known as <b>Loki</b> 🐺
 </h1>
 
-<div style="display:flex; margin: 0px; width: 100%">
-  <img align="right" alt="Loki-image" height="auto" width="400" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png"/>
-  <div style="line-height: 3.0; fond-size: 25px;">
-    <br><br>
-    - 😄 Legend: Loki<br>
-    - 🔭 Freelance Developer<br>
-    - 🖥️ Cadet from 42 Luanda<br>
-    - 🌱 Currently working with the C & Python languages<br>
-    - 🚀 Visionary: Aspiring to start my own company<br>
-    - 💪 Always seeking new challenges<br>
-    - 👊 Demonstrating who the real boss is
-  </div>
-</div>
-<br><br><br><br>
-
-### Languages & Tools
-
-<hr style="background: rgb(100, 100, 150, 0.4); height: 2px; border: none;">
-
-<div style="margin-top: 20px; text-align: center;">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cs,cpp,html,css,js,ts,java,python,git,github,bash,vscode,figma,markdown,mysql,php,nodejs,react,laravel,bootstrap,postman,sublime" />
-  </a>
-</div>
+<p align="center">
+  💻 Developer • 🐧 Linux User • 🚀 Open Source Enthusiast
+</p>
 
 <br>
 
-### Social Media & Channels
+<img 
+  align="right" 
+  alt="Loki illustration" 
+  width="380" 
+  src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png"
+/>
 
-<hr style="background: rgb(100, 100, 150, 0.4); height: 2px; border: none;">
+### 👨‍💻 About Me
 
-<div align="center">
+- 😄 **Nickname:** Loki  
+- 🔭 **Role:** Freelance Developer  
+- 🖥️ **Education:** Cadet at **42 Luanda**  
+- 🧠 **Current Focus:**  
+  - Python for **Artificial Intelligence development**
+  - Machine Learning & problem-solving  
+- 🌱 **Main Languages:** TypeScript & Python & C++  
+- 🚀 **Vision:** Build my own tech company  
+- 💪 **Mindset:** Always seeking new challenges  
+- 👊 **Attitude:** Proving results through code  
 
-  [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com)
-  [![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/agentehackers/)
-  [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/channels/)
-  [![Gmail](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sebastiaol.carvalho22@gmail.com)
-  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebasti%C3%A3o-de-carvalho-26035b253/)
-</div>
+<br clear="right"/>
+
+
+## 🛠️ Languages & Tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img 
+      src="https://skillicons.dev/icons?i=c,cs,cpp,html,css,js,ts,java,python,git,github,bash,vscode,figma,markdown,mysql,php,nodejs,react,laravel,bootstrap,postman,sublime&perline=8" 
+    />
+  </a>
+</p>
+
+<br>
+
+## 🌐 Social Media & Channels
+
+<p align="center">
+  <a href="https://www.youtube.com">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/agentehackers/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://discord.com/channels/">
+    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"/>
+  </a>
+  <a href="mailto:sebastiaol.carvalho22@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sebasti%C3%A3o-de-carvalho-26035b253/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
 <br>
 
@@ -50,6 +72,8 @@
 
 <div align="center">
 
-  | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=Disaster-Loki&show_icons=true&locale=en&layout=compact&theme=dracula) | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Disaster-Loki&show_icons=true&locale=en&theme=dracula) |
+  | ![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs?username=Disaster-Loki&layout=compact&theme=dracula) | ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=Disaster-Loki&show_icons=true&theme=dracula) |
   | --- | --- |
+
 </div>
+
