@@ -20,11 +20,11 @@
 
 - 😄 **Nickname:** Loki  
 - 🔭 **Role:** Freelance Developer  
-- 🖥️ **Education:** Cadet at **42 Luanda**  
+- 🖥️ **Education:** Human Coder at **42 Luanda**  
 - 🧠 **Current Focus:**  
   - Python for **Artificial Intelligence development**
   - Machine Learning & problem-solving  
-- 🌱 **Main Languages:** TypeScript & Python & C++  
+- 🌱 **Main Languages:** Java, TypeScript & Python & C++  
 - 🚀 **Vision:** Build my own tech company  
 - 💪 **Mindset:** Always seeking new challenges  
 - 👊 **Attitude:** Proving results through code  
