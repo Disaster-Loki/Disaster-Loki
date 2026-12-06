@@ -1,6 +1,6 @@
-<svg width="100%" viewBox="0 0 1200 62" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="02 // Tech Stack &amp; Ecosystem">
+<svg width="100%" viewBox="0 0 1200 66" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="02 // Tech Stack &amp; Ecosystem">
   <defs>
-    <linearGradient id="hdrBg" x1="0" y1="0" x2="1200" y2="62" gradientUnits="userSpaceOnUse">
+    <linearGradient id="hdrBg" x1="0" y1="0" x2="1200" y2="66" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B0E14"/>
       <stop offset="100%" stop-color="#111620"/>
     </linearGradient>
@@ -8,17 +8,17 @@
       .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
     </style>
   </defs>
-  <rect x="1.5" y="1.5" width="1197" height="59" rx="6" fill="url(#hdrBg)" stroke="#30363D" stroke-width="1.2"/>
-  <rect x="1.5" y="1.5" width="5" height="59" rx="2" fill="#EF4444"/>
-  <circle cx="28" cy="31" r="4" fill="#EF4444">
+  <rect x="1.5" y="1.5" width="1197" height="63" rx="6" fill="url(#hdrBg)" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="1.5" y="1.5" width="5" height="63" rx="2" fill="#EF4444"/>
+  <circle cx="28" cy="33" r="4.5" fill="#EF4444">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
   </circle>
-  <text x="46" y="36" class="mono" font-size="16.5" font-weight="700" letter-spacing="1.8" fill="#F8FAFC">
+  <text x="46" y="39" class="mono" font-size="18.5" font-weight="700" letter-spacing="1.6" fill="#F8FAFC">
     <tspan fill="#EF4444">02</tspan> // TECH STACK &amp; ECOSYSTEM
   </text>
-  <line x1="415" y1="31" x2="1030" y2="31" stroke="#262C36" stroke-width="1"/>
-  <rect x="415" y="30" width="56" height="2" fill="#EF4444" opacity="0.85">
-    <animate attributeName="x" values="415;974;415" dur="6s" repeatCount="indefinite"/>
+  <line x1="455" y1="33" x2="900" y2="33" stroke="#262C36" stroke-width="1"/>
+  <rect x="455" y="32" width="56" height="2" fill="#EF4444" opacity="0.85">
+    <animate attributeName="x" values="455;844;455" dur="6s" repeatCount="indefinite"/>
   </rect>
-  <text x="1174" y="35" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.4" fill="#94A3B8">FULLSTACK · SYSTEMS · DEVOPS</text>
+  <text x="1174" y="38" text-anchor="end" class="mono" font-size="13.5" letter-spacing="1.2" fill="#94A3B8">FULLSTACK · SYSTEMS · DEVOPS</text>
 </svg>

@@ -1,7 +1,7 @@
-<svg width="100%" viewBox="0 0 1200 368" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sebastião De Carvalho — Full Stack Developer and Software Engineer">
+<svg width="100%" viewBox="0 0 1200 376" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sebastião De Carvalho — Full Stack Developer and Software Engineer">
   <defs>
     <!-- Balanced Carbon Black Background -->
-    <linearGradient id="heroBg" x1="0" y1="0" x2="1200" y2="368" gradientUnits="userSpaceOnUse">
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1200" y2="376" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#090B0F"/>
       <stop offset="52%" stop-color="#0E1117"/>
       <stop offset="100%" stop-color="#090B0F"/>
@@ -47,7 +47,7 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
     </radialGradient>
     <mask id="gridMask">
-      <rect width="1200" height="368" fill="url(#gridMaskGrad)"/>
+      <rect width="1200" height="376" fill="url(#gridMaskGrad)"/>
     </mask>
 
     <filter id="softRedGlow" x="-30%" y="-30%" width="160%" height="160%">
@@ -59,7 +59,7 @@
     </filter>
 
     <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="364" rx="8"/>
+      <rect x="2" y="2" width="1196" height="372" rx="8"/>
     </clipPath>
 
     <style>
@@ -75,82 +75,82 @@
 
   <g clip-path="url(#cardClip)">
     <!-- Carbon Base -->
-    <rect width="1200" height="368" fill="url(#heroBg)"/>
+    <rect width="1200" height="376" fill="url(#heroBg)"/>
 
     <!-- Subtle Animated Space Grid -->
     <g mask="url(#gridMask)">
-      <rect width="1200" height="368" fill="url(#techGrid)">
+      <rect width="1200" height="376" fill="url(#techGrid)">
         <animateTransform attributeName="transform" type="translate" from="0 0" to="32 32" dur="22s" repeatCount="indefinite"/>
       </rect>
     </g>
 
     <!-- Soft Atmospheric Spotlights -->
-    <ellipse cx="640" cy="180" rx="520" ry="170" fill="url(#crimsonAura)"/>
-    <circle cx="165" cy="188" r="130" fill="url(#logoAura)"/>
+    <ellipse cx="640" cy="184" rx="520" ry="172" fill="url(#crimsonAura)"/>
+    <circle cx="162" cy="190" r="130" fill="url(#logoAura)"/>
 
     <!-- Subtle Orbit Rings (Top-Right Ambient) -->
     <g opacity="0.3" stroke="#30363D" fill="none">
-      <circle cx="1075" cy="76" r="108" stroke-width="1" stroke-dasharray="6 8">
-        <animateTransform attributeName="transform" type="rotate" from="0 1075 76" to="360 1075 76" dur="50s" repeatCount="indefinite"/>
+      <circle cx="1075" cy="78" r="108" stroke-width="1" stroke-dasharray="6 8">
+        <animateTransform attributeName="transform" type="rotate" from="0 1075 78" to="360 1075 78" dur="50s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1075" cy="76" r="76" stroke-width="0.8" stroke="#EF4444" stroke-opacity="0.35" stroke-dasharray="3 7">
-        <animateTransform attributeName="transform" type="rotate" from="360 1075 76" to="0 1075 76" dur="34s" repeatCount="indefinite"/>
+      <circle cx="1075" cy="78" r="76" stroke-width="0.8" stroke="#EF4444" stroke-opacity="0.35" stroke-dasharray="3 7">
+        <animateTransform attributeName="transform" type="rotate" from="360 1075 78" to="0 1075 78" dur="34s" repeatCount="indefinite"/>
       </circle>
     </g>
 
-    <!-- Ambient Floating Particles (White + Subtle Crimson) -->
+    <!-- Ambient Floating Particles -->
     <g>
-      <circle cx="120" cy="330" r="1.4" fill="#94A3B8" opacity="0.45">
-        <animate attributeName="cy" values="350;35" dur="13s" repeatCount="indefinite"/>
+      <circle cx="120" cy="336" r="1.4" fill="#94A3B8" opacity="0.45">
+        <animate attributeName="cy" values="358;35" dur="13s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0.55;0" dur="13s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="355" cy="300" r="1.5" fill="#EF4444" opacity="0.45">
-        <animate attributeName="cy" values="355;25" dur="15s" repeatCount="indefinite"/>
+      <circle cx="355" cy="306" r="1.5" fill="#EF4444" opacity="0.45">
+        <animate attributeName="cy" values="362;25" dur="15s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0.6;0" dur="15s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="560" cy="315" r="1.2" fill="#E2E8F0" opacity="0.35">
-        <animate attributeName="cy" values="345;30" dur="11s" repeatCount="indefinite"/>
+      <circle cx="560" cy="322" r="1.2" fill="#E2E8F0" opacity="0.35">
+        <animate attributeName="cy" values="352;30" dur="11s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0.5;0" dur="11s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="815" cy="340" r="1.6" fill="#EF4444" opacity="0.45">
-        <animate attributeName="cy" values="360;20" dur="14s" repeatCount="indefinite"/>
+      <circle cx="815" cy="346" r="1.6" fill="#EF4444" opacity="0.45">
+        <animate attributeName="cy" values="366;20" dur="14s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0.6;0" dur="14s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1040" cy="310" r="1.3" fill="#94A3B8" opacity="0.4">
-        <animate attributeName="cy" values="350;30" dur="12s" repeatCount="indefinite"/>
+      <circle cx="1040" cy="316" r="1.3" fill="#94A3B8" opacity="0.4">
+        <animate attributeName="cy" values="358;30" dur="12s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0.55;0" dur="12s" repeatCount="indefinite"/>
       </circle>
     </g>
 
     <!-- Gentle Scan Sweep -->
     <rect x="0" y="-40" width="1200" height="40" fill="url(#scanSweep)">
-      <animate attributeName="y" values="-40;372" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-40;380" dur="7.5s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Top HUD Status Bar -->
-    <line x1="28" y1="48" x2="1172" y2="48" stroke="#262C36" stroke-width="1"/>
-    <circle cx="42" cy="27" r="4" fill="#EF4444" filter="url(#softRedGlow)">
+    <!-- Top HUD Status Bar (+2px) -->
+    <line x1="28" y1="50" x2="1172" y2="50" stroke="#262C36" stroke-width="1"/>
+    <circle cx="42" cy="28" r="4.5" fill="#EF4444" filter="url(#softRedGlow)">
       <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="56" y="31" class="mono" font-size="11.5" font-weight="600" letter-spacing="2" fill="#CBD5E1">
+    <text x="58" y="33" class="mono" font-size="13.5" font-weight="600" letter-spacing="1.8" fill="#CBD5E1">
       PROFILE // <tspan fill="#F8FAFC">ONLINE</tspan>
     </text>
-    <text x="1164" y="31" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.5" fill="#94A3B8">
+    <text x="1164" y="33" text-anchor="end" class="mono" font-size="13.5" letter-spacing="1.2" fill="#94A3B8">
       LUANDA, ANGOLA  <tspan fill="#EF4444">·</tspan>  08°50'S 13°14'E
     </text>
 
     <!-- Left Emblem: Geometric SC Monogram -->
-    <g transform="translate(162, 186)">
-      <circle cx="0" cy="0" r="78" stroke="#262C36" stroke-width="1.2" stroke-dasharray="14 8 4 8" fill="none">
+    <g transform="translate(160, 190)">
+      <circle cx="0" cy="0" r="80" stroke="#262C36" stroke-width="1.2" stroke-dasharray="14 8 4 8" fill="none">
         <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="0" cy="0" r="65" stroke="#EF4444" stroke-opacity="0.75" stroke-width="1.5" stroke-dasharray="42 165" fill="none">
+      <circle cx="0" cy="0" r="67" stroke="#EF4444" stroke-opacity="0.75" stroke-width="1.6" stroke-dasharray="42 165" fill="none">
         <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="14s" repeatCount="indefinite"/>
       </circle>
-      <rect x="-50" y="-50" width="100" height="100" rx="6" fill="#141820" stroke="#30363D" stroke-width="1.5"/>
+      <rect x="-52" y="-52" width="104" height="104" rx="6" fill="#141820" stroke="#30363D" stroke-width="1.5"/>
 
       <!-- Geometric SC Monogram (< / \) -->
-      <g transform="translate(-40, -40) scale(1.25)" fill="none" stroke="#F8FAFC" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter">
+      <g transform="translate(-41, -41) scale(1.28)" fill="none" stroke="#F8FAFC" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter">
         <path d="M 46 15 H 18 L 30 27"/>
         <line x1="20" y1="43" x2="43" y2="20" stroke="#EF4444"/>
         <line x1="33" y1="35" x2="46" y2="48"/>
@@ -158,46 +158,46 @@
       </g>
     </g>
 
-    <!-- Main Identity Block (Evergreen Roles Only) -->
-    <g transform="translate(285, 118)">
+    <!-- Main Identity Block (+2px across all labels) -->
+    <g transform="translate(282, 120)">
       <!-- Eyebrow Pill -->
-      <rect x="0" y="-18" width="446" height="26" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <rect x="0" y="-18" width="4" height="26" rx="1" fill="#EF4444"/>
-      <text x="16" y="-1" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#E2E8F0">
+      <rect x="0" y="-20" width="520" height="28" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <rect x="0" y="-20" width="4" height="28" rx="1" fill="#EF4444"/>
+      <text x="16" y="-1" class="mono" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#E2E8F0">
         FULL STACK DEVELOPER  <tspan fill="#EF4444">·</tspan>  SOFTWARE ENGINEER
       </text>
 
-      <!-- Hero Name (High Contrast) -->
-      <text x="0" y="54" class="sans" font-size="48" font-weight="800" letter-spacing="1" fill="#F8FAFC">
+      <!-- Hero Name -->
+      <text x="0" y="54" class="sans" font-size="50" font-weight="800" letter-spacing="1" fill="#F8FAFC">
         SEBASTIÃO <tspan fill="#EF4444">DE CARVALHO</tspan>
       </text>
 
       <!-- Clean Animated Underline -->
-      <rect x="0" y="72" width="840" height="2" fill="url(#beamGrad)"/>
-      <rect x="0" y="71.5" width="85" height="3" fill="#EF4444" filter="url(#softRedGlow)">
-        <animate attributeName="x" values="0;755;0" dur="6s" repeatCount="indefinite"/>
+      <rect x="0" y="72" width="860" height="2" fill="url(#beamGrad)"/>
+      <rect x="0" y="71.5" width="88" height="3" fill="#EF4444" filter="url(#softRedGlow)">
+        <animate attributeName="x" values="0;772;0" dur="6s" repeatCount="indefinite"/>
       </rect>
 
-      <!-- Core Disciplines -->
-      <text x="0" y="106" class="sans" font-size="17" font-weight="500" fill="#CBD5E1">
+      <!-- Core Disciplines (+2px) -->
+      <text x="0" y="108" class="sans" font-size="19" font-weight="500" fill="#CBD5E1">
         Web &amp; Mobile Platforms  <tspan fill="#EF4444">·</tspan>  Low-Level Systems (C/C++)  <tspan fill="#EF4444">·</tspan>  DevOps &amp; Security
       </text>
 
-      <!-- Evergreen Credentials -->
-      <text x="0" y="135" class="mono" font-size="13" fill="#94A3B8">
+      <!-- Evergreen Credentials (+2px) -->
+      <text x="0" y="138" class="mono" font-size="15" fill="#94A3B8">
         42 Luanda (Software Engineering)  <tspan fill="#475569">|</tspan>  BSc Computer Science (IMETRO)  <tspan fill="#475569">|</tspan>  CS50 Harvard
       </text>
     </g>
 
-    <!-- Bottom Terminal Bar -->
-    <rect x="28" y="302" width="1144" height="40" rx="6" fill="#141820" stroke="#262C36" stroke-width="1"/>
-    <text x="46" y="327" class="mono" font-size="13" fill="#CBD5E1">
+    <!-- Bottom Terminal Bar (+2px) -->
+    <rect x="28" y="308" width="1144" height="44" rx="6" fill="#141820" stroke="#262C36" stroke-width="1"/>
+    <text x="46" y="335" class="mono" font-size="15" fill="#CBD5E1">
       <tspan fill="#EF4444" font-weight="700">sebastiao@dev</tspan><tspan fill="#64748B">:</tspan><tspan fill="#F8FAFC">~</tspan><tspan fill="#EF4444">$</tspan> building resilient software — from low-level C/C++ to cloud production
     </text>
-    <rect x="752" y="314" width="8.5" height="16" fill="#EF4444" class="cursor-blink"/>
-    <text x="1154" y="326" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#94A3B8">SDE-CARV.VERCEL.APP</text>
+    <rect x="844" y="321" width="9" height="18" fill="#EF4444" class="cursor-blink"/>
+    <text x="1154" y="335" text-anchor="end" class="mono" font-size="13" letter-spacing="1.2" fill="#94A3B8">SDE-CARV.VERCEL.APP</text>
   </g>
 
   <!-- Crisp Outer Border -->
-  <rect x="1.5" y="1.5" width="1197" height="365" rx="8" stroke="#30363D" stroke-width="1.5" fill="none"/>
+  <rect x="1.5" y="1.5" width="1197" height="373" rx="8" stroke="#30363D" stroke-width="1.5" fill="none"/>
 </svg>

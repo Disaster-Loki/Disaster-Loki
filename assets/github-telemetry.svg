@@ -1,6 +1,6 @@
-<svg width="100%" viewBox="0 0 1200 292" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Telemetry for Disaster-Loki — 21 Public Repositories">
+<svg width="100%" viewBox="0 0 1200 306" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Telemetry for Disaster-Loki — 21 Public Repositories">
   <defs>
-    <linearGradient id="telBg" x1="0" y1="0" x2="1200" y2="292" gradientUnits="userSpaceOnUse">
+    <linearGradient id="telBg" x1="0" y1="0" x2="1200" y2="306" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B0E14"/>
       <stop offset="100%" stop-color="#0E1219"/>
     </linearGradient>
@@ -15,66 +15,66 @@
   </defs>
 
   <!-- Outer Card -->
-  <rect x="1.5" y="1.5" width="1197" height="289" rx="8" fill="url(#telBg)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="1197" height="303" rx="8" fill="url(#telBg)" stroke="#30363D" stroke-width="1.5"/>
 
-  <!-- Top Telemetry Bar -->
-  <circle cx="30" cy="27" r="4" fill="#EF4444">
+  <!-- Top Telemetry Bar (+2px) -->
+  <circle cx="30" cy="28" r="4.5" fill="#EF4444">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="46" y="31" class="mono" font-size="12" font-weight="700" letter-spacing="1.6" fill="#F8FAFC">
+  <text x="46" y="33" class="mono" font-size="14" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">
     LIVE TELEMETRY // <tspan fill="#94A3B8">@DISASTER-LOKI</tspan>
   </text>
-  <text x="1170" y="31" text-anchor="end" class="mono" font-size="11" letter-spacing="1" fill="#94A3B8">
-    AUTO-SYNC ACTIVE  <tspan fill="#475569">|</tspan>  UPDATED: 2026-12-06 15:42 UTC
+  <text x="1170" y="33" text-anchor="end" class="mono" font-size="13" letter-spacing="0.8" fill="#94A3B8">
+    AUTO-SYNC ACTIVE  <tspan fill="#475569">|</tspan>  UPDATED: 2026-12-06 15:54 UTC
   </text>
-  <line x1="24" y1="46" x2="1176" y2="46" stroke="#262C36" stroke-width="1"/>
+  <line x1="24" y1="48" x2="1176" y2="48" stroke="#262C36" stroke-width="1"/>
 
-  <!-- KPI 1: PUBLIC REPOSITORIES (Highlighted with Crimson Accent) -->
-  <g transform="translate(24, 64)">
-    <rect width="276" height="114" rx="6" fill="url(#kpiFeatured)" stroke="#DC2626" stroke-opacity="0.7" stroke-width="1.4"/>
+  <!-- KPI 1: PUBLIC REPOSITORIES (+2px) -->
+  <g transform="translate(24, 66)">
+    <rect width="276" height="118" rx="6" fill="url(#kpiFeatured)" stroke="#DC2626" stroke-opacity="0.7" stroke-width="1.4"/>
     <rect width="276" height="3" rx="1" fill="#EF4444"/>
-    <text x="18" y="28" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="#FCA5A5">PUBLIC REPOSITORIES</text>
-    <text x="18" y="80" class="sans" font-size="46" font-weight="800" fill="#F8FAFC">21</text>
-    <rect x="150" y="56" width="108" height="22" rx="4" fill="#231217" stroke="#7F1D1D" stroke-width="1"/>
-    <circle cx="162" cy="67" r="3" fill="#EF4444">
+    <text x="18" y="30" class="mono" font-size="13" font-weight="700" letter-spacing="1.2" fill="#FCA5A5">PUBLIC REPOSITORIES</text>
+    <text x="18" y="82" class="sans" font-size="48" font-weight="800" fill="#F8FAFC">21</text>
+    <rect x="134" y="56" width="124" height="24" rx="4" fill="#231217" stroke="#7F1D1D" stroke-width="1"/>
+    <circle cx="147" cy="68" r="3.5" fill="#EF4444">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="172" y="71" class="mono" font-size="9.5" font-weight="700" fill="#FCA5A5">AUTO-SYNCED</text>
-    <text x="18" y="102" class="sans" font-size="11.5" fill="#94A3B8">Auto-updates on new public repos</text>
+    <text x="158" y="72" class="mono" font-size="11.5" font-weight="700" fill="#FCA5A5">AUTO-SYNCED</text>
+    <text x="18" y="106" class="sans" font-size="13.5" fill="#94A3B8">Auto-updates on new repos</text>
   </g>
 
-  <!-- KPI 2: TOTAL STARS -->
-  <g transform="translate(316, 64)">
-    <rect width="276" height="114" rx="6" fill="#141820" stroke="#262C36" stroke-width="1.2"/>
-    <text x="18" y="28" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="#94A3B8">TOTAL STARS</text>
-    <text x="18" y="80" class="sans" font-size="46" font-weight="800" fill="#F8FAFC">8</text>
-    <text x="18" y="102" class="sans" font-size="11.5" fill="#94A3B8">Across public repositories</text>
+  <!-- KPI 2: TOTAL STARS (+2px) -->
+  <g transform="translate(316, 66)">
+    <rect width="276" height="118" rx="6" fill="#141820" stroke="#262C36" stroke-width="1.2"/>
+    <text x="18" y="30" class="mono" font-size="13" font-weight="700" letter-spacing="1.2" fill="#94A3B8">TOTAL STARS</text>
+    <text x="18" y="82" class="sans" font-size="48" font-weight="800" fill="#F8FAFC">8</text>
+    <text x="18" y="106" class="sans" font-size="13.5" fill="#94A3B8">Across public repositories</text>
   </g>
 
-  <!-- KPI 3: FOLLOWERS -->
-  <g transform="translate(608, 64)">
-    <rect width="276" height="114" rx="6" fill="#141820" stroke="#262C36" stroke-width="1.2"/>
-    <text x="18" y="28" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="#94A3B8">GITHUB FOLLOWERS</text>
-    <text x="18" y="80" class="sans" font-size="46" font-weight="800" fill="#F8FAFC">13</text>
-    <text x="18" y="102" class="sans" font-size="11.5" fill="#94A3B8">Developer community</text>
+  <!-- KPI 3: FOLLOWERS (+2px) -->
+  <g transform="translate(608, 66)">
+    <rect width="276" height="118" rx="6" fill="#141820" stroke="#262C36" stroke-width="1.2"/>
+    <text x="18" y="30" class="mono" font-size="13" font-weight="700" letter-spacing="1.2" fill="#94A3B8">GITHUB FOLLOWERS</text>
+    <text x="18" y="82" class="sans" font-size="48" font-weight="800" fill="#F8FAFC">13</text>
+    <text x="18" y="106" class="sans" font-size="13.5" fill="#94A3B8">Developer community</text>
   </g>
 
-  <!-- KPI 4: PRIMARY LANGUAGE -->
-  <g transform="translate(900, 64)">
-    <rect width="276" height="114" rx="6" fill="#141820" stroke="#262C36" stroke-width="1.2"/>
-    <text x="18" y="28" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="#94A3B8">TOP REPO LANGUAGE</text>
-    <text x="18" y="78" class="sans" font-size="38" font-weight="800" fill="#F8FAFC">C</text>
-    <text x="18" y="102" class="sans" font-size="11.5" fill="#94A3B8">9 active languages</text>
+  <!-- KPI 4: PRIMARY LANGUAGE (+2px) -->
+  <g transform="translate(900, 66)">
+    <rect width="276" height="118" rx="6" fill="#141820" stroke="#262C36" stroke-width="1.2"/>
+    <text x="18" y="30" class="mono" font-size="13" font-weight="700" letter-spacing="1.2" fill="#94A3B8">TOP REPO LANGUAGE</text>
+    <text x="18" y="80" class="sans" font-size="40" font-weight="800" fill="#F8FAFC">C</text>
+    <text x="18" y="106" class="sans" font-size="13.5" fill="#94A3B8">9 active languages</text>
   </g>
 
-  <!-- Language Distribution Bar -->
-  <text x="42" y="206" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#CBD5E1">
+  <!-- Language Distribution Bar (+2px) -->
+  <text x="42" y="210" class="mono" font-size="13.5" font-weight="700" letter-spacing="1.2" fill="#CBD5E1">
     REPOSITORY LANGUAGE DISTRIBUTION
   </text>
-  <rect x="42" y="220" width="1116" height="10" rx="2" fill="#212630"/>
-  <rect x="42.0" y="220" width="316.9" height="10" rx="2" fill="#EF4444"/><rect x="360.9" y="220" width="210.6" height="10" rx="2" fill="#F8FAFC"/><rect x="573.4" y="220" width="104.3" height="10" rx="2" fill="#94A3B8"/><rect x="679.7" y="220" width="104.3" height="10" rx="2" fill="#B91C1C"/><rect x="786.0" y="220" width="104.3" height="10" rx="2" fill="#64748B"/><rect x="892.3" y="220" width="263.7" height="10" rx="2" fill="#475569"/>
-  <rect x="42" y="220" width="84" height="10" rx="2" fill="#FFFFFF" opacity="0.14">
+  <rect x="42" y="224" width="1116" height="11" rx="2" fill="#212630"/>
+  <rect x="42.0" y="224" width="316.9" height="11" rx="2" fill="#EF4444"/><rect x="360.9" y="224" width="210.6" height="11" rx="2" fill="#F8FAFC"/><rect x="573.4" y="224" width="104.3" height="11" rx="2" fill="#94A3B8"/><rect x="679.7" y="224" width="104.3" height="11" rx="2" fill="#B91C1C"/><rect x="786.0" y="224" width="104.3" height="11" rx="2" fill="#64748B"/><rect x="892.3" y="224" width="263.7" height="11" rx="2" fill="#475569"/>
+  <rect x="42" y="224" width="84" height="11" rx="2" fill="#FFFFFF" opacity="0.14">
     <animate attributeName="x" values="42;1074;42" dur="7s" repeatCount="indefinite"/>
   </rect>
-  <g transform="translate(42, 248)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#EF4444"/><text x="18" y="11" class="mono" font-size="12" fill="#E2E8F0">C <tspan fill="#94A3B8">28.6%</tspan></text></g><g transform="translate(228, 248)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#F8FAFC"/><text x="18" y="11" class="mono" font-size="12" fill="#E2E8F0">Java <tspan fill="#94A3B8">19.0%</tspan></text></g><g transform="translate(414, 248)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#94A3B8"/><text x="18" y="11" class="mono" font-size="12" fill="#E2E8F0">C++ <tspan fill="#94A3B8">9.5%</tspan></text></g><g transform="translate(600, 248)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#B91C1C"/><text x="18" y="11" class="mono" font-size="12" fill="#E2E8F0">JavaScript <tspan fill="#94A3B8">9.5%</tspan></text></g><g transform="translate(786, 248)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#64748B"/><text x="18" y="11" class="mono" font-size="12" fill="#E2E8F0">PHP <tspan fill="#94A3B8">9.5%</tspan></text></g><g transform="translate(972, 248)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#475569"/><text x="18" y="11" class="mono" font-size="12" fill="#E2E8F0">Other <tspan fill="#94A3B8">23.8%</tspan></text></g>
+  <g transform="translate(42, 252)"><rect x="0" y="2" width="11" height="11" rx="2" fill="#EF4444"/><text x="18" y="12" class="mono" font-size="14" fill="#E2E8F0">C <tspan fill="#94A3B8">28.6%</tspan></text></g><g transform="translate(228, 252)"><rect x="0" y="2" width="11" height="11" rx="2" fill="#F8FAFC"/><text x="18" y="12" class="mono" font-size="14" fill="#E2E8F0">Java <tspan fill="#94A3B8">19.0%</tspan></text></g><g transform="translate(414, 252)"><rect x="0" y="2" width="11" height="11" rx="2" fill="#94A3B8"/><text x="18" y="12" class="mono" font-size="14" fill="#E2E8F0">C++ <tspan fill="#94A3B8">9.5%</tspan></text></g><g transform="translate(600, 252)"><rect x="0" y="2" width="11" height="11" rx="2" fill="#B91C1C"/><text x="18" y="12" class="mono" font-size="14" fill="#E2E8F0">JavaScript <tspan fill="#94A3B8">9.5%</tspan></text></g><g transform="translate(786, 252)"><rect x="0" y="2" width="11" height="11" rx="2" fill="#64748B"/><text x="18" y="12" class="mono" font-size="14" fill="#E2E8F0">PHP <tspan fill="#94A3B8">9.5%</tspan></text></g><g transform="translate(972, 252)"><rect x="0" y="2" width="11" height="11" rx="2" fill="#475569"/><text x="18" y="12" class="mono" font-size="14" fill="#E2E8F0">Other <tspan fill="#94A3B8">23.8%</tspan></text></g>
 </svg>
