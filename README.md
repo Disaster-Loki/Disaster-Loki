@@ -69,7 +69,7 @@
 </div>
 
 <p align="center">
-  <sub>Currently indexing <!-- PUBLIC_REPOS_START --><strong>21 Public Repositories</strong><!-- PUBLIC_REPOS_END --> · Automatically synchronized via GitHub Actions &amp; live GitHub API telemetry.</sub>
+  <sub>Currently indexing <!-- PUBLIC_REPOS_START --><strong>31 Public Repositories</strong><!-- PUBLIC_REPOS_END --> · Automatically synchronized via GitHub Actions &amp; live GitHub API telemetry.</sub>
 </p>
 
 <br />
