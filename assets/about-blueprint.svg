@@ -1,0 +1,128 @@
+<svg width="100%" viewBox="0 0 1200 326" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="About Sebastião De Carvalho — Engineering Profile">
+  <defs>
+    <linearGradient id="aboutBg" x1="0" y1="0" x2="1200" y2="326" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#0E1219"/>
+    </linearGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#991B1B"/>
+      <stop offset="65%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1s steps(1, end) infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Clean Dark Container -->
+  <rect x="1.5" y="1.5" width="1197" height="323" rx="8" fill="url(#aboutBg)" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Section Title Strip -->
+  <rect x="24" y="20" width="4" height="20" rx="1" fill="#EF4444"/>
+  <text x="38" y="35" class="mono" font-size="13" font-weight="700" letter-spacing="1.8" fill="#F8FAFC">
+    <tspan fill="#EF4444">01</tspan> // ENGINEERING DOSSIER
+  </text>
+  <line x1="268" y1="30" x2="1174" y2="30" stroke="#262C36" stroke-width="1"/>
+  <rect x="268" y="29" width="60" height="2" fill="#EF4444" opacity="0.85">
+    <animate attributeName="x" values="268;1114;268" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- LEFT PANEL: Evergreen Terminal Identity -->
+  <g transform="translate(24, 56)">
+    <rect width="568" height="246" rx="6" fill="#141820" stroke="#262C36" stroke-width="1.2"/>
+    <rect width="568" height="32" rx="6" fill="#1A202B"/>
+    <rect y="26" width="568" height="6" fill="#1A202B"/>
+    <line x1="0" y1="32" x2="568" y2="32" stroke="#262C36" stroke-width="1"/>
+    <circle cx="18" cy="16" r="4.5" fill="#EF4444"/>
+    <circle cx="34" cy="16" r="4.5" fill="#475569"/>
+    <circle cx="50" cy="16" r="4.5" fill="#334155"/>
+    <text x="70" y="20" class="mono" font-size="11.5" fill="#94A3B8">profile.json</text>
+
+    <text x="20" y="58" class="mono" font-size="12.5" fill="#64748B">{</text>
+
+    <text x="36" y="82" class="mono" font-size="12.5">
+      <tspan fill="#F87171">"title"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#F8FAFC">"Full Stack Developer &amp; Software Engineer"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+
+    <text x="36" y="106" class="mono" font-size="12.5">
+      <tspan fill="#F87171">"location"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#E2E8F0">"Luanda, Angola · Coding since 2017"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+
+    <text x="36" y="130" class="mono" font-size="12.5">
+      <tspan fill="#F87171">"education"</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#E2E8F0">"42 Luanda '26"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#E2E8F0">"BSc CS @ IMETRO '26"</tspan><tspan fill="#64748B">],</tspan>
+    </text>
+
+    <text x="36" y="154" class="mono" font-size="12.5">
+      <tspan fill="#F87171">"credentials"</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#E2E8F0">"CS50 Harvard"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#E2E8F0">"freeCodeCamp Full Stack"</tspan><tspan fill="#64748B">],</tspan>
+    </text>
+
+    <text x="36" y="178" class="mono" font-size="12.5">
+      <tspan fill="#F87171">"languages"</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#E2E8F0">"PT (Native)"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#E2E8F0">"EN (B2)"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#E2E8F0">"JA (N5)"</tspan><tspan fill="#64748B">],</tspan>
+    </text>
+
+    <text x="36" y="202" class="mono" font-size="12.5">
+      <tspan fill="#F87171">"focus"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#F8FAFC">"Architecture, Distributed Systems &amp; AI Security"</tspan>
+    </text>
+
+    <text x="20" y="226" class="mono" font-size="12.5" fill="#64748B">}</text>
+    <rect x="36" y="214" width="8" height="14" fill="#EF4444" class="cursor"/>
+  </g>
+
+  <!-- RIGHT PANEL: Core Engineering Pillars -->
+  <g transform="translate(612, 56)">
+    <rect width="564" height="246" rx="6" fill="#141820" stroke="#262C36" stroke-width="1.2"/>
+    <rect width="564" height="32" rx="6" fill="#1A202B"/>
+    <rect y="26" width="564" height="6" fill="#1A202B"/>
+    <line x1="0" y1="32" x2="564" y2="32" stroke="#262C36" stroke-width="1"/>
+    <text x="18" y="20" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">CORE ENGINEERING PILLARS</text>
+    <text x="546" y="20" text-anchor="end" class="mono" font-size="11" fill="#EF4444">ACTIVE</text>
+
+    <!-- Pillar 1 -->
+    <g transform="translate(20, 56)">
+      <text x="0" y="0" class="sans" font-size="13" font-weight="600" fill="#F8FAFC">Full Stack Web &amp; Mobile</text>
+      <text x="524" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">Next.js · React Native · Spring Boot</text>
+      <rect x="0" y="9" width="524" height="6" rx="3" fill="#212630"/>
+      <rect x="0" y="9" width="496" height="6" rx="3" fill="url(#accentBar)">
+        <animate attributeName="width" values="472;504;472" dur="6.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Pillar 2 -->
+    <g transform="translate(20, 102)">
+      <text x="0" y="0" class="sans" font-size="13" font-weight="600" fill="#F8FAFC">Systems &amp; Low-Level Engineering</text>
+      <text x="524" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">C · C++ · UNIX/POSIX · WebSockets</text>
+      <rect x="0" y="9" width="524" height="6" rx="3" fill="#212630"/>
+      <rect x="0" y="9" width="474" height="6" rx="3" fill="url(#accentBar)">
+        <animate attributeName="width" values="450;484;450" dur="7.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Pillar 3 -->
+    <g transform="translate(20, 148)">
+      <text x="0" y="0" class="sans" font-size="13" font-weight="600" fill="#F8FAFC">Cloud, DevOps &amp; Infrastructure</text>
+      <text x="524" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">Docker · Kubernetes · Nginx · CI/CD</text>
+      <rect x="0" y="9" width="524" height="6" rx="3" fill="#212630"/>
+      <rect x="0" y="9" width="452" height="6" rx="3" fill="url(#accentBar)">
+        <animate attributeName="width" values="428;462;428" dur="6.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Pillar 4 -->
+    <g transform="translate(20, 194)">
+      <text x="0" y="0" class="sans" font-size="13" font-weight="600" fill="#F8FAFC">Cybersecurity &amp; AI Systems</text>
+      <text x="524" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">IDPS · ML Pipelines · OAuth2 · 2FA</text>
+      <rect x="0" y="9" width="524" height="6" rx="3" fill="#212630"/>
+      <rect x="0" y="9" width="430" height="6" rx="3" fill="url(#accentBar)">
+        <animate attributeName="width" values="408;442;408" dur="6.9s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
