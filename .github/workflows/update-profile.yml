@@ -1,0 +1,54 @@
+name: Update Profile Telemetry & Snake
+
+on:
+  schedule:
+    # Auto-sync every 4 hours so new public repos appear automatically
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_stats.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update GitHub telemetry HUD & public repo count
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/update_stats.py
+
+      - name: Generate Black & Red contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/github-snake-red.svg?palette=github-dark&color_snake=#ef4444&color_dots=#141419,#450a0a,#991b1b,#dc2626,#ff2a3b
+
+      - name: Commit and push updated profile assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-telemetry.svg assets/github-snake-red.svg README.md
+          if git diff --cached --quiet; then
+            echo "No profile telemetry changes to commit."
+          else
+            git commit -m "chore(telemetry): auto-sync public repos & contribution graph [skip ci]"
+            git push
+          fi
